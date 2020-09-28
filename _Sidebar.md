@@ -4,4 +4,6 @@ Welcome to PingOS wiki!
 
 Please select your language:
 
-* [PingOS 1.0 Chinese]()
+* [PingOS 1.0 Chinese](v1_CN_Home)
+
+## Test
