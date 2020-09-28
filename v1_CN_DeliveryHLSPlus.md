@@ -117,6 +117,29 @@ Context: rtmp, server, application
 
 ### hls2_timeout
 
+### rtmp_auto_pull
+
+Syntax: rtmp_auto_pull on|off
+
+Context: rtmp, server, application
+
+* 内部链路回源开关, 如果开启per_worker功能，建议关闭此开关
+* 默认开启on
+```bash
+   rtmp_auto_pull on;
+```
+
+### rtmp_auto_pull_port
+
+Syntax: rtmp_auto_pull_port unix:/tmp/inner.sock
+
+Context: rtmp, server, application
+
+* 内部链路unix回源端口, 如果开启per_worker功能，无需关注
+* 默认值 unix:/tmp/inner.sock
+```bash
+   rtmp_auto_pull_port unix:/tmp/rtmp;
+```
 
 ## HLS+ 多进程配置模板
 
