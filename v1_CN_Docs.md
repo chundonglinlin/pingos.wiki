@@ -11,7 +11,7 @@
 
 ## [per-worker配置](v1_CN_PerWorker)
 
-Nginx如何集成以及开启per_worker功能，在多worker的状态下通过端口RTMP拉流或者HTTP拉流（HDL、HLS）？PerWorker相关知识，Nginx配置PerWorker？参考链接：[Delivery HLS+](v1_CN_PerWorker)
+Nginx如何集成以及开启per_worker功能，在多worker的状态下通过端口RTMP拉流或者HTTP拉流（HDL、HLS）？PerWorker相关知识，Nginx配置PerWorker？参考链接：[PerWorkerListen](v1_CN_PerWorker)
 
 ## [Nginx日志](v1_CN_Log_PingOS)
 
