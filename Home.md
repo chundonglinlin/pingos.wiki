@@ -4,7 +4,7 @@ Welcome to PingOS wiki!
 
 PingOS v1.0 was released at 2019-10-01.
 
-* [PingOS v1.0 Chinese](cn1)
+* [PingOS v1.0 Chinese][cn1]
 
 ## Test
 
