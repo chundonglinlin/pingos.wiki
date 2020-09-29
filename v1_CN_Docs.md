@@ -15,7 +15,7 @@ Nginx如何集成以及开启per_worker功能，在多worker的状态下通过�
 
 ## [notify配置](v1_CN_Notify)
 
-利用这些配置把Nginx与业务系统对接，以此来实现集群化、鉴权、动态回源、动态转推、客户端在线统计的功能参考链接：[Notify](v1_CN_Notify)
+利用这些配置把Nginx与业务系统对接，以此来实现集群化、鉴权、动态回源、动态转推、客户端在线统计的功能 参考链接：[Notify](v1_CN_Notify)
 
 ## [nginx日志](v1_CN_Log_PingOS)
 
