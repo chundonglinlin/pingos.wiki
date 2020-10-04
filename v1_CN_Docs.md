@@ -21,6 +21,10 @@ Nginx如何集成以及开启per_worker功能，在多worker的状态下通过�
 
 如何利用`回源`模式拉流。参考链接：[Pull](v1_CN_Pull)
 
+## [推流](v1_CN_Push)
+
+如何利用`转推`模式推流。参考链接：[Push](v1_CN_Push)
+
 ## [多进程模式](v1_CN_MultiWorker)
 
 在nginx多进程情况下rtmp或http连接被分配到不同worker进程时，推流端连接和拉流端连接可能会被分配到不同进程，从而导致一定概率的无法拉流，如何解决呢？参考链接：[MultiWorker](v1_CN_MultiWorker)
